@@ -38,21 +38,82 @@ When you first connect to a repository via the RAP, you will be greeted with the
 In order to set a value in the repository, the following command should be used.
 
 ```
-SET <key-name> <value>
+SET <key> <value>
 ```
 
 This corresponds to the [set](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#set) operation of the repository. 
+
+The server responds with the below upon a successful set.
+
+```
+OK
+```
 
 ### Adding a value
 In order to add a value to a particular key, the following command should be used.
 
 ```
-ADD <key-name> <value>
+ADD <key> <value>
 ```
 
 This corresponds to the [add](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#add) operation of the repository. 
+
+The server responds with the below upon a successful addition.
+
 ```
-SET <key-name> <value>
+OK
+```
+
+### Deleting a key
+In order to delete a particular key, the following command should be used.
+
+```
+DELETE <key>
+```
+
+This corresponds to the [delete](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#delete) operation of the repository.
+
+The server responds with the below regardless of whether the key exists.
+
+```
+OK
+```
+
+### Getting a key
+In order to get the values that correspond to a particular key, the following command should be used.
+
+```
+GET <key>
+```
+
+This corresponds to the [get](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#get) operation of the repository.
+
+The server responds with the below if the key exists.
+
+```
+OK <value>
+```
+
+If the key does not exist, the server returns the following
+
+```
+OK
+```
+
+
+### Summing up the values of a key
+In order to sum up the values that correspond to a particular key, the following command should be used.
+
+```
+SUM <key>
+```
+
+This corresponds to the [get](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#get) operation of the repository. 
+
+The server responds with the below upon a successful summation.
+
+```
+OK <sum>
 ```
 
 ## Peer Discovery
