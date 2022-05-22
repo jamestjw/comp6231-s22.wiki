@@ -177,6 +177,30 @@ DELETE b
 
 `R1` would then forward the response of `R2` to the client. 
 
-If the server does not recognise the peer server, e.g. if a user intends to communicate with a server that does not exist or if the server has not been discovered via the [PDP](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#peer-discovery)
+If the server does not recognise the peer server, e.g. if a user intends to communicate with a server that does not exist or if the server has not been discovered yet via the [PDP](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#peer-discovery), the server responds with the below error message
+
+
+```
+ERR Non-existence or ambiguous repository R2
+```
+
+## Distributed operations
+Clients are also able to carry out distributed aggregations
+
+### Distributed sum
+Suppose that the client is connected to `R1` and wants to sum up the values that correspond to the key `a` on the servers `R1`, `R2`, and `R3`. The below command should be used
+
+```
+DSUM a INCLUDING R2 R3
+```
+
+This returns the below on a successful summation
+
+
+```
+OK <sum>
+```
+
+This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the sum would be 0.
 
 
