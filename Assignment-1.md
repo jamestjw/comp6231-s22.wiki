@@ -28,7 +28,16 @@ Delete a particular key-value pair by specifying the key. This is a no-op if the
 ### Reset (TODO!)
 Wipe out the entire repository
 
+## Repository Access Protocol (RAP)
+
+### Initial connection
+When you first connect to a repository via the RAP, you will be greeted with the message `OK Repository <<ID>> ready`. The server identifies itself with a unique ID.
+
+### Setting a value
+In order to set a value in the repository, this corresponds to the [add operation]() of the repository.
+
 ## Peer Discovery
 
-## Repository Access Protocol (RAP)
+## Extended Repository Access Protocol (ERAP)
+
 
