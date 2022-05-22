@@ -142,6 +142,22 @@ ALIVE R2 127.123.8.1 60521
 A peer that receives an **existence message** will parse it and store the details of its fellow peer in a `PeerDictionary`. If 2 different peers with different addresses and ports claim to have the same ID, that ID will then be blacklisted and users will no longer be able to connect to it.
 
 ## Extended Repository Access Protocol (ERAP)
+
+## List peers
+In order to find out which peers are connected to a particular server, the client may use the command
+
+```
+GET-PEERS
+```
+
+After which the server responds with a list of IDs that correspond to its peers.
+
+```
+OK R2, R4, R5, R1
+```
+
+## Remote operations
+
 All the operations that are valid in the RAP are also valid here, users are just given the possibility of specifying which repository should each action be carried out on. For example, the below command would set the key `A` to a value of `10`.
 
 ```
