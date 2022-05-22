@@ -29,12 +29,31 @@ Delete a particular key-value pair by specifying the key. This is a no-op if the
 Wipe out the entire repository
 
 ## Repository Access Protocol (RAP)
+All commands are case sensitive. When the server encounters an invalid syntax or an invalid argument, it returns an error message that begins with `ERR`.
 
 ### Initial connection
 When you first connect to a repository via the RAP, you will be greeted with the message `OK Repository <<ID>> ready`. The server identifies itself with a unique ID.
 
 ### Setting a value
-In order to set a value in the repository, this corresponds to the [add operation]() of the repository.
+In order to set a value in the repository, the following command should be used.
+
+```
+SET <key-name> <value>
+```
+
+This corresponds to the [set](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#set) operation of the repository. 
+
+### Adding a value
+In order to add a value to a particular key, the following command should be used.
+
+```
+ADD <key-name> <value>
+```
+
+This corresponds to the [add](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#add) operation of the repository. 
+```
+SET <key-name> <value>
+```
 
 ## Peer Discovery
 
