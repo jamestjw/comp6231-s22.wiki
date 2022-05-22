@@ -117,7 +117,66 @@ OK <sum>
 ```
 
 ## Peer Discovery
+The peer discovery protocol (PDP) makes use of a known address and port for communication, i.e. `230.0.0.0:6789`.
+
+Every 5 seconds, each peer sends out a **discovery message** to the above multicast address. The message has the format
+
+```
+DISCOVER <peer-id>
+```
+
+e.g. the peer with ID `R1` would send out the message `DISCOVER R1`.
+
+The peers who receive this discovery message should then respond with an **existence message** of the following format to announce their existence
+
+```
+ALIVE <peer-id> <address> <port-number>
+```
+
+e.g. suppose that the peer `R2` responds to `R1`, it would send the message
+
+```
+ALIVE R2 127.123.8.1 60521
+```
+
+A peer that receives an **existence message** will parse it and store the details of its fellow peer in a `PeerDictionary`. If 2 different peers with different addresses and ports claim to have the same ID, that ID will then be blacklisted and users will no longer be able to connect to it.
 
 ## Extended Repository Access Protocol (ERAP)
+All the operations that are valid in the RAP are also valid here, users are just given the possibility of specifying which repository should each action be carried out on. For example, the below command would set the key `A` to a value of `10`.
+
+```
+SET A 10
+```
+
+If the client intends to set the value of `A` on a different repository, he may do so by specifying the exact repository using the dot notation, e.g. 
+
+```
+SET R1.A 10
+```
+
+The above is also valid for all the commands that have been defined in the RAP. Below is a non-exhaustive list of examples 
+
+```
+GET R5.b
+SUM R4.c
+ADD R2.d 5
+DELETE R1.a
+```
+
+When a particular server is requested to carry out an operation on a peer, it forwards the operation to its peer. For instance, if the server `R1` receives the below request
+
+```
+DELETE R2.b
+```
+
+It searches for the address and port of `R2` in its `PeerDictionary` and sends the following command to `R2`
+
+```
+DELETE b
+```
+
+`R1` would then forward the response of `R2` to the client. 
+
+If the server does not recognise the peer server, e.g. if a user intends to communicate with a server that does not exist or if the server has not been discovered via the [PDP](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#peer-discovery)
 
 
