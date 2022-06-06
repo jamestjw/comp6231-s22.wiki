@@ -46,7 +46,7 @@ In order to set a value in the repository, the following command should be used.
 SET <key> <value>
 ```
 
-This corresponds to the [set](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#set) operation of the repository. 
+This corresponds to the [set](#set) operation of the repository. 
 
 The server responds with the below upon a successful set.
 
@@ -61,7 +61,7 @@ In order to add a value to a particular key, the following command should be use
 ADD <key> <value>
 ```
 
-This corresponds to the [add](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#add) operation of the repository. 
+This corresponds to the [add](#add) operation of the repository. 
 
 The server responds with the below upon a successful addition.
 
@@ -76,7 +76,7 @@ In order to delete a particular key, the following command should be used.
 DELETE <key>
 ```
 
-This corresponds to the [delete](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#delete) operation of the repository.
+This corresponds to the [delete](#delete) operation of the repository.
 
 The server responds with the below regardless of whether the key exists.
 
@@ -91,7 +91,7 @@ In order to get the values that correspond to a particular key, the following co
 GET <key>
 ```
 
-This corresponds to the [get](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#get) operation of the repository.
+This corresponds to the [get](#get) operation of the repository.
 
 The server responds with the below if the key exists.
 
@@ -112,7 +112,7 @@ In order to sum up the values that correspond to a particular key, the following
 SUM <key>
 ```
 
-This corresponds to the [get](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#get) operation of the repository. 
+This corresponds to the [get](#get) operation of the repository. 
 
 The server responds with the below upon a successful summation.
 
@@ -131,7 +131,7 @@ MIN <key>
 MAX <key>
 ```
 
-This corresponds to the [min](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#min) and [max](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#max) operations of the repository. 
+This corresponds to the [min](#min) and [max](#max) operations of the repository. 
 
 The server responds with the below upon a successful aggregation.
 
@@ -232,7 +232,7 @@ DELETE b
 
 `R1` would then forward the response of `R2` to the client. 
 
-If the server does not recognise the peer server, e.g. if a user intends to communicate with a server that does not exist or if the server has not been discovered yet via the [PDP](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#peer-discovery), the server responds with the below error message
+If the server does not recognise the peer server, e.g. if a user intends to communicate with a server that does not exist or if the server has not been discovered yet via the [PDP](#peer-discovery), the server responds with the below error message
 
 
 ```
