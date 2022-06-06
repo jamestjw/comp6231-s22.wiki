@@ -131,7 +131,7 @@ MIN <key>
 MAX <key>
 ```
 
-This corresponds to the [min](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#min) and [max](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#max operations of the repository. 
+This corresponds to the [min](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#min) and [max](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#max) operations of the repository. 
 
 The server responds with the below upon a successful aggregation.
 
