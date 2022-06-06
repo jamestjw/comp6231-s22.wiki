@@ -247,4 +247,52 @@ OK <sum>
 
 This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the sum would be 0.
 
+### Distributed average
+Suppose that the client is connected to `R1` and wants to find the average value of `a` across the repositories `R1`, `R2`, and `R3`. The below command should be used
+
+```
+DAVG a INCLUDING R2 R3
+```
+
+This returns the below on a successful aggregation
+
+
+```
+OK <avg>
+```
+
+This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the result would be  `null`, i.e. 
+
+```
+OK
+```
+
+### Distributed min/max
+Suppose that the client is connected to `R1` and wants to find the min/max value of `a` across the repositories `R1`, `R2`, and `R3`. The below command should be used
+
+```
+DMIN a INCLUDING R2 R3
+```
+
+or
+
+```
+DMAX a INCLUDING R2 R3
+```
+
+
+This returns the below on a successful aggregation
+
+
+```
+OK <res>
+```
+
+This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the result would be  `null`, i.e. 
+
+```
+OK
+```
+
+
 
