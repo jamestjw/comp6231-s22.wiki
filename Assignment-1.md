@@ -305,5 +305,42 @@ This does not return an error if the key does not exist on any of the servers, i
 OK
 ```
 
+## Sample run
+Launching the server gives out the following output
+```
+Servers are listening on ports [50494, 50495, 50496, 50497, 50498].
+
+Press hit ENTER if you wish to stop the servers. Note that the service may NOT stop immediately.
+```
+
+We can see the ports on which each repository is listening to. Suppose that we connect to R1 (the first port) and run the following commands, we can expect the following behaviour
+
+```
+OK Repository <<R1>> ready
+>>> SET a 12
+OK
+>>> DELETE b
+OK
+>>> ADD a 13
+OK
+>>> GET a
+OK 12, 13
+>>> SUM a
+OK 25
+>>> AVG a
+OK 12,50
+>>> MIN a
+OK 12
+>>> MAX a
+OK 13
+>>> SET a 10
+OK
+>>> GET a
+OK 10
+>>> RESET a
+OK
+>>> GET a
+OK
+```
 
 
