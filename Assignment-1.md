@@ -341,6 +341,26 @@ OK 10
 OK
 >>> GET a
 OK
+>>> SET a 5
+OK
+>>> ADD a 2
+OK
+>>> SET R2.a 10
+OK
+>>> GET a
+OK 5, 2
+>>> GET R1.a
+OK 5, 2
+>>> GET R2.a
+OK 10
+>>> SET R3.a 20
+OK
+>>> DSUM a INCLUDING R2 R3
+OK 37
+>>> DMAX a INCLUDING R2 R3
+OK 20
+>>> DMIN a INCLUDING R2 R3
+OK 2
+>>> DAVG a INCLUDING R2 R3
+OK 9,25
 ```
-
-
