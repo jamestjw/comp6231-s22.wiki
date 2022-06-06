@@ -1,7 +1,7 @@
 # Assignment 1
 
 ## Class Diagram
-![Assignment 1 class diagram](https://www.plantuml.com/plantuml/png/dLPDRzim3BtdL-YsZoA7zcWKNTDaM8krIn07s64O1iKc7A6o54XokgpeVnyboxOiEzr73q7rI4cFv2FbQsseCbN9oKnhLeWIX27d9EDKQv8pMYXQJkhL2a0jm536DNcU4FoR4fhd2hHEI6eK4uL7zrAPX31XtDhzd942p0hnj-zgoyiaF9PbXab1rR4zEQU69kIMwjq3tNjiosdso9d6msTAqUDbVUlLfBl27XyGzGPT6mwIvHx9WOE1cSXlcZDR1sGMSNe_dVOE3PYdG5Ms0zNotlkjIHHOmr5LeaS58sKwamTGrbz7DaqFC8PZf0k_xG7pJmkm3hu8KMfhjsCAwX3mLB2NTtbKE0lMVgjU2P68p1u1aGMMnMeYTUkklculFqOqjnNZUO_56lHU2lrdkYibZSmazuIVKQU6PI_aPhsSBUQpTFDZjLnlGef_7L4Z2glyI1PMfBvihPAw4hRAY3as-kZd-dNdHZbDz6jagfcH9tlWf9Qn2OTXMEGUPNrv9mmKeAvwme_yTLLQnBisnnuA2ovajUNWiPA9eMD9Vmv1f92oNn0QsaBNuh7isb23hhRuv4HeRyXckLWcv0j0JioEwGz-VyQbXh25uwH6Ua959oGGCQupAWGeHEj_FFoacB7e2aLblhf58AqakE5qXsyLqCTSFecvB4igyizmxFJ_xRltsg65mnfAQS0xHkSePri3xeC3fBZP-kkAcpZ_ZU-dkWeuvzAwnFDA6rckA6lyDE2jOd1HTgZ1NZFrarnZJCybfYipuDXkfUH0HLW15m_b_DR5rqsWVqvuLx7_u8vL2PBQZPuHXM233bWtuNJvQmV-UJY4zXUz6MFdoNdpv7NGHHz2bMzaxTTlQqGlGb6Famrgwba-K2OsErHTFaYwaVkkIaF1uYN3pIuXySt35XjxOHOZyxZNDDtpSkz6G3SRMfaWw4vkslML-Mt36ndf_U-E0UDuVBSXdlPituGnbo2yCNCGufXvaFycq_UoA8ByjayYTtZYxTugA-Dx2FCF-17dqz7kmhpS2Lo8pBLqiFdCLKcPZqf9rSibtjJfv1gx3pySVmC0 "Assignment 1 class diagram")
+![Assignment 1 class diagram](https://www.plantuml.com/plantuml/png/dLPDRzim3BtdL-YsZoA7zcWKNTDaM8krIn07s64O1iKc7A6o54XokgpeVnyboxOiEzr73q7rI4cFv2FbQsseCbN9oKnhLeWIX27d9EDKQv8pMYXQJkhL2a0jm536DNcU4FoR4fhd2hHEI6eK4uL7zrAPX31XtDhzd942p0hnj-zgoyiaF9PbXab1rR4zEQU69kIMwjq3tNjiosdso9d6msTAqUDbVUlLfBl27XyGzGPT6mwIvHx9WOE1cSXlcZDR1sGMSNe_dVOE3PYdG5Ms0zNotlkjIHHOmr5LeaS58sKwamTGrbz7DaqFC8PZf0k_xG7pJmkm3hu8KMfhjsCAwX3mLB2NTtbKE0lMVgjU2P68p1u1aGMMnMeYTUkklculFqOqjnNZUO_56lHU2lrdkYibZSmazuIVKQU6PI_aPhsSBUQpTFDZjLnlGef_7L4Z2glyI1PMfBvihPAw4hRAY3as-kZd-dNdHZbDz6jagfcH9tlWf9Qn2OTXMEGUPNrv9mmKeAvwme_yTLLQnBisnnuA2ovajUNWiPA9eMD9Vmv170imajsK_OBGkIr-BIZBk0q_w7IBJqw4-uPibejbGhu0vCJicFxWzsTSQWZREavqf35KUK82OUCweqA0GhJ-nyDFYXcBhb1evgjR179BWXjET_rM0NtCvPEOoxAa8lyCnwudldttNZkqS5X3AGrun-WSvMnhm7rmW1GtMtzTSHFNfF7zL5S1PrzQbtrUQIFB5MMDdmQyLGmkoWurs6kmVf9hZEcvn7Hb1XpRhPGSg0WhuEAXdD-w-BgfzCy9xohs7zonAa5Ikt4qeX1isW7h9fmkV-qZS1uEflr5R-xO6NFUF8CTTD67KEKRMVlrMntHYr3KusI3cdgM3vI9pGvLbm-IRkI-gz9Gi7Z9SBDBI7ppiCN6Nft5o8pkDKttvDox4T3DXbOc2BgJctPzPQRRy4R6VFzRPC0u7kbjYASzstTYp2K8RymSX3Xc7kI_oVIzB8eWl-qpoHsUUBktoihu7iBy0txO-NIqkp0lTm8N8dCj7Mm-SrLIvgDIKlLoYJTrEhd6xiEFoTy0 "Assignment 1 class diagram")
 
 ## Repository
 A repository allows the storage of values (**integers only** for the sake of simplifying things) corresponding to keys (any string is a valid key as long as it does not contain a dot).
@@ -21,11 +21,16 @@ Returns the sum of values corresponding to a particular key. This returns 0 if t
 ### Delete
 Delete a particular key-value pair by specifying the key. This is a no-op if the key does not exist.
 
-### Min (TODO)
-### Max (TODO)
-### Avg (TODO)
+### Min
+Returns the minimum value corresponding to a particular key. This returns `null` if the key does not exist.
 
-### Reset (TODO!)
+### Max
+Returns the maximum value corresponding to a particular key. This returns `null` if the key does not exist.
+
+### Avg
+Returns the average value (in floating point) corresponding to a particular key. This returns 0.0 if the key does not exist.
+
+### Reset
 Wipe out the entire repository
 
 ## Repository Access Protocol (RAP)
@@ -100,7 +105,6 @@ If the key does not exist, the server returns the following
 OK
 ```
 
-
 ### Summing up the values of a key
 In order to sum up the values that correspond to a particular key, the following command should be used.
 
@@ -114,6 +118,30 @@ The server responds with the below upon a successful summation.
 
 ```
 OK <sum>
+```
+
+### Finding the minimum/maximum value of a key
+In order to find the min/max value that corresponds to a particular key, the following commands should be used.
+
+```
+MIN <key>
+```
+
+```
+MAX <key>
+```
+
+This corresponds to the [min](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#min) and [max](https://github.com/jamestjw/comp6231-s22/wiki/Assignment-1#max operations of the repository. 
+
+The server responds with the below upon a successful aggregation.
+
+```
+OK <result>
+```
+
+In the event that the key has not been assigned to a value, the following response should be expected instead.
+```
+OK
 ```
 
 ## Peer Discovery
