@@ -144,6 +144,17 @@ In the event that the key has not been assigned to a value, the following respon
 OK
 ```
 
+### Resetting a repository
+This removes all the data on a particular repository, the command is
+```
+RESET
+```
+
+Upon a successful reset, the server responds with the following
+```
+OK
+```
+
 ## Peer Discovery
 The peer discovery protocol (PDP) makes use of a known address and port for communication, i.e. `230.0.0.0:6789`.
 
