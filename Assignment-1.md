@@ -272,10 +272,10 @@ This returns the below on a successful aggregation
 OK <avg>
 ```
 
-This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the result would be  `null`, i.e. 
+This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the result would be  `0.0`, i.e. 
 
 ```
-OK
+OK 0.0
 ```
 
 ### Distributed min/max
