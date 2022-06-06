@@ -13,7 +13,7 @@ Development of the project was carried out in a [Github repository](https://gith
 ## Class Diagram
 ![Assignment 1 class diagram](https://www.plantuml.com/plantuml/png/dLPDRzim3BtdL-YsZoA7zcWKNTDaM8krIn07s64O1iKc7A6o54XokgpeVnyboxOiEzr73q7rI4cFv2FbQsseCbN9oKnhLeWIX27d9EDKQv8pMYXQJkhL2a0jm536DNcU4FoR4fhd2hHEI6eK4uL7zrAPX31XtDhzd942p0hnj-zgoyiaF9PbXab1rR4zEQU69kIMwjq3tNjiosdso9d6msTAqUDbVUlLfBl27XyGzGPT6mwIvHx9WOE1cSXlcZDR1sGMSNe_dVOE3PYdG5Ms0zNotlkjIHHOmr5LeaS58sKwamTGrbz7DaqFC8PZf0k_xG7pJmkm3hu8KMfhjsCAwX3mLB2NTtbKE0lMVgjU2P68p1u1aGMMnMeYTUkklculFqOqjnNZUO_56lHU2lrdkYibZSmazuIVKQU6PI_aPhsSBUQpTFDZjLnlGef_7L4Z2glyI1PMfBvihPAw4hRAY3as-kZd-dNdHZbDz6jagfcH9tlWf9Qn2OTXMEGUPNrv9mmKeAvwme_yTLLQnBisnnuA2ovajUNWiPA9eMD9Vmv170imajsK_OBGkIr-BIZBk0q_w7IBJqw4-uPibejbGhu0vCJicFxWzsTSQWZREavqf35KUK82OUCweqA0GhJ-nyDFYXcBhb1evgjR179BWXjET_rM0NtCvPEOoxAa8lyCnwudldttNZkqS5X3AGrun-WSvMnhm7rmW1GtMtzTSHFNfF7zL5S1PrzQbtrUQIFB5MMDdmQyLGmkoWurs6kmVf9hZEcvn7Hb1XpRhPGSg0WhuEAXdD-w-BgfzCy9xohs7zonAa5Ikt4qeX1isW7h9fmkV-qZS1uEflr5R-xO6NFUF8CTTD67KEKRMVlrMntHYr3KusI3cdgM3vI9pGvLbm-IRkI-gz9Gi7Z9SBDBI7ppiCN6Nft5o8pkDKttvDox4T3DXbOc2BgJctPzPQRRy4R6VFzRPC0u7kbjYASzstTYp2K8RymSX3Xc7kI_oVIzB8eWl-qpoHsUUBktoihu7iBy0txO-NIqkp0lTm8N8dCj7Mm-SrLIvgDIKlLoYJTrEhd6xiEFoTy0 "Assignment 1 class diagram")
 
-## Repository
+## Repository Core
 A repository allows the storage of values (**integers only** for the sake of simplifying things) corresponding to keys (any string is a valid key as long as it does not contain a dot).
 
 ### Set
@@ -42,6 +42,9 @@ Returns the average value (in floating point) corresponding to a particular key.
 
 ### Reset
 Wipe out the entire repository
+
+## Repository Server
+A TCP listener that implements the client side (RAP and ERAP) protocol.
 
 ## Repository Access Protocol (RAP)
 All commands are case sensitive. When the server encounters an invalid syntax or an invalid argument, it returns an error message that begins with `ERR`.
