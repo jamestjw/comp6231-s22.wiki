@@ -16,6 +16,9 @@ The implementation platform is Java
 ## Repository Core
 A repository allows the storage of values (**integers only** for the sake of simplifying things) corresponding to keys (any string is a valid key as long as it does not contain a dot).
 
+The Repository Core package defines the core interfaces that are implemented in the service
+implementation.
+
 ## Repository Implementation (Basic Functionality) 
 
 ### Set
