@@ -94,6 +94,8 @@ The client program connects to a given repository, demonstrating basic as well a
 
 ## Error Handling
 
+Errors are handled in the repository implementation. In case of errors, RepException is thrown, by which, the exception is eventually caught and processed by the client.
+
 ## The UML Diagram
 
 
