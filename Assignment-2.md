@@ -13,6 +13,11 @@ Development of the project was carried out in a [Github repository](https://gith
 ## Implementation Platform 
 The implementation platform is Java
 
+## Class diagram
+
+![image](https://user-images.githubusercontent.com/97997053/176484162-08d18d46-ee3d-4266-b4f3-16b34eb980f2.png)
+
+
 ## Repository Core
 A repository allows the storage of values (**integers only** for the sake of simplifying things) corresponding to keys (any string is a valid key as long as it does not contain a dot).
 
@@ -118,10 +123,6 @@ enables the client to query aggregate methods over multiple repositories
 ## Error Handling
 
 Errors are handled in the repository implementation. In case of errors, `RepException` is thrown, by which, the exception is eventually caught and processed by the client.
-
-## The UML Diagram
-
-https://www.plantuml.com/plantuml/png/dLPDRzGm4BtxLvXoMMXNMf2G05LHeUMm0eIq5LnAGTvacZLrx61FLbrL_Uyq7zb9upgrS0zjFI_Futbl9ZbnA2nMXMBFS0C5y589gHcQagFXQuDe2fv92obAevcxbheKLXHSIGsuAu4RYnl3MAg4S_nKIT38RnddXroaAJYtWi8WhA0qJgAn4jpinNk-DJAx1ysvS0ui_eQ_is_hFv3Y4Mz_4-QGRuMgu5GejHRfzMof4NAmGy0rxFRXSxHIvyDe8QJkjYyk-y1Tdx7H6b8qbXyVymse4YnFalO2EU2Pj4rqHxpB_LuFMa4k7ThTzzMIOEqV7iy4fgzH64Hd3VFfjtoUOT8rHAuhX8pYOzAFk-LP53419yZlcDG8zagam9SVyjn2BX3gEjD-adHcSLL1X9t4hOksEGNEJBLMqAbwy_W3XTHUu64khKjxn_W9XJqLPydXOUIMm3bAEgmxeZTeitabTJQuHAYeVjt3vsHKiAFzOQFIPQH264Fr3MD8DCAGV8CxaCa2QTic39ReF2qgFG8zgiEJ1RBW06asjPOdnY_IuN5toQG9WwuAi0BXHsq6rsSuzjUGKRbPJzMYHqoVOUTc4y-BBADZ_3de0AV26IX0w13ZGVXLIDtt8WhRDBjVTAhYETYjJE7f2RiN-7RQsX5oXnfcNXUcJcZYmNbtVOB5seWkKdwwIQ54QNJj8TZ_aoG46PZCtPCem0PmI_f52nGlx7I_XSTehFN2ypQ-3U8RYwRGv6YF7rn-VqUFHBzZOwOWUMRSBu_xmg4f-zIe1JqVihQat5lpY-UBnTlNYyLH9jm6iilvBpuMeCSo-kJnIDwygt_s90b_Q7fQBF3k6MJIV4csYGm1j1ZD_k4ASD1xTCpXSuSuw2Dak5Wp-cXD5yHJjEMWgyGeuwEV8ebNXXACo2GW8_DlEP598EqGoS6h0_wIY3fz4dvWEvwV-XuHJnfPe_yc8J0x0PrLXVe7
 
 
 
