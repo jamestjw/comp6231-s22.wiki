@@ -28,10 +28,10 @@ Make a particular key correspond to a list containing just the given value.
 Adds a value to the list of values that correspond to a particular key. If the key does not exist yet, then a new list will be created for it.
 
 ### List
-list keys
+Lists all keys
 
 ### Get
-Returns a particular list of values corresponding to a particular key, If key does not exist, returns error. // returns an empty list if the key does not exist.
+Returns a particular list of values corresponding to a particular key, If the key does not exist, returns error. (Returns an empty list if the key does not exist)
 
 ### Sum
 Returns the sum of values corresponding to a particular key. This returns 0 if the key does not exist.
@@ -59,33 +59,48 @@ By receiving a key, and a callback, enumerates all values associated with the gi
 
 ## Repository Implementation (Extended Functionality) 
 
-By calling the method aggregate(), the client informs the
+By calling the method `aggregate()`, the client informs the
 Distributed Repository that which repositories are to be used.
 
 ### Distributed sum
-Integer dsum(String key, String[] repids);
+`Integer dsum(String key, String[] repids);`
 Returns the sum of values corresponding to a particular key. This returns 0 if the key does not exist.
 
 This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the sum would be 0.
 
+e.g.
+```
+r1.dsum("a", new String[] { "R2", "R3" })
+```
+
 ### Distributed average
 Suppose that the client is connected to `R1` and wants to find the average value of `a` across the repositories `R1`, `R2`, and `R3`. The below command should be used
 
-Double davg(String key, String[] repids);
+`Double davg(String key, String[] repids);`
+
+e.g.
+```
+r1.davg("a", new String[] { "R2", "R3" })
+```
 
 ### Distributed min/max
 Suppose that the client is connected to `R1` and wants to find the min/max value of `a` across the repositories `R1`, `R2`, and `R3`. The below command should be used
 
-Integer dmin(String key, String[] repids);
+`Integer dmin(String key, String[] repids);`
 
-Integer dmax(String key, String[] repids);
+`Integer dmax(String key, String[] repids);`
+
+e.g.
+```
+r1.dmin("a", new String[] { "R2", "R3" })
+```
 
 ## Service Deamon
 The deamon registers the RMI repository. The service uses distribution module, as specied in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
 
 ## Distribution
-By Extending the IDirectory interface, the IRegistry interface provides a distributed registry mechanism
-for all repositories. Each repository registers itself through the IRegistry.register() method. 
+By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanism
+for all repositories. Each repository registers itself through the `IRegistry.register()` method. 
 Each repository is responsible to keep track of all other registries.
 
 
@@ -94,7 +109,7 @@ The client program connects to a given repository, demonstrating basic as well a
 
 ## Error Handling
 
-Errors are handled in the repository implementation. In case of errors, RepException is thrown, by which, the exception is eventually caught and processed by the client.
+Errors are handled in the repository implementation. In case of errors, `RepException` is thrown, by which, the exception is eventually caught and processed by the client.
 
 ## The UML Diagram
 
