@@ -64,6 +64,7 @@ Distributed Repository that which repositories are to be used.
 
 ### Distributed sum
 `Integer dsum(String key, String[] repids);`
+
 Returns the sum of values corresponding to a particular key. This returns 0 if the key does not exist.
 
 This does not return an error if the key does not exist on any of the servers, if the key is absent on all the servers the sum would be 0.
@@ -98,14 +99,21 @@ r1.dmin("a", new String[] { "R2", "R3" })
 ## Service Deamon
 The deamon registers the RMI repository. The service uses distribution module, as specied in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
 
-## Distribution
-By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanism
+## Repository Distribution and Registry
+By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanismnm 
 for all repositories. Each repository registers itself through the `IRegistry.register()` method. 
 Each repository is responsible to keep track of all other registries.
 
+## Peer Discovery
+
+Implemented using RMI, by which every repository will keep a copy of all registered repository.
+Upon receiving a new registration request, the receiving repository will add the information to its in-memory database, and then replicate the info to all connected repositories by passing along the information, thereby implementing a full mesh and all repositories will have the links to all other repositories. If the information already exists, the information is discarded.
 
 ## Client
-The client program connects to a given repository, demonstrating basic as well as extended repository functionalities
+The client may connect to any repository. Access to all repositories are available through
+the IDistributedRepository interface. This interface provides local access to the local
+repository, including the local aggregate method(s). Additionally, the aggregate interface
+enables the client to query aggregate methods over multiple repositories
 
 ## Error Handling
 
