@@ -102,23 +102,18 @@ r1.dmin("a", new String[] { "R2", "R3" })
 ```
 
 ## Service Deamon
-The deamon registers the RMI repository. The service uses distribution module, as specied in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
+The deamon registers the RMI repository. The service uses the distribution module, as specified in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
 
 ## Repository Distribution and Registry
-By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanismnm 
+By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanism 
 for all repositories. Each repository registers itself through the `IRegistry.register()` method. 
 Each repository is responsible to keep track of all other registries.
 
-## Peer Discovery
-
-Implemented using RMI, by which every repository will keep a copy of all registered repository.
-Upon receiving a new registration request, the receiving repository will add the information to its in-memory database, and then replicate the info to all connected repositories by passing along the information, thereby implementing a full mesh and all repositories will have the links to all other repositories. If the information already exists, the information is discarded.
+## Peer Registration
+Implemented using RMI, every repository has a registry that keeps track of all active peers. When a new node joins the network, it communicates its entry to a known peer. The said peer takes note of the addition of this new node and spreads this information to its other peers. This propagation of information only occurs when a new and unknown peer registers itself to a node, i.e. if a node encounters the registration of an already registered peer, the request is ignored. This allows us to achieve a full mesh and all repositories will have references to all the other repositories.
 
 ## Client
-The client may connect to any repository. Access to all repositories are available through
-the IDistributedRepository interface. This interface provides local access to the local
-repository, including the local aggregate method(s). Additionally, the aggregate interface
-enables the client to query aggregate methods over multiple repositories
+The client may connect to any repository. Access to all repositories are available through the `IDistributedRepository` interface. This interface provides local access to the local repository, including the local aggregate method(s). Additionally, the aggregate interface enables the client to query aggregate methods over multiple repositories.
 
 ## Error Handling
 
