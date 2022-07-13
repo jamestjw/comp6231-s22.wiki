@@ -54,7 +54,7 @@ Returns the maximum value corresponding to a particular key. This returns `null`
 Returns the average value (in floating point) corresponding to a particular key. This returns 0.0 if the key does not exist.
 
 ### Reset
-Wipe out the entire repository
+Wipes out the entire repository
 
 ### Enum Keys
 By receiving a callback, enumerates all keys currently stored in the repository.
@@ -102,7 +102,7 @@ r1.dmin("a", new String[] { "R2", "R3" })
 ```
 
 ## Service Deamon
-The deamon registers the RMI repository. The service uses the distribution module, as specified in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
+The deamon registers the RMI repository. The service uses the distribution module, as specified in section 4.4 of the Assignment specification. Upon stopping the service, the service unregisters itself from the network of known repositories
 
 ## Repository Distribution and Registry
 By extending the `IDirectory` interface, the `IRegistry` interface provides a distributed registry mechanism 
