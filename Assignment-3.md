@@ -5,7 +5,7 @@
 Development of the project was carried out in a [Github repository](https://github.com/jamestjw/comp6231-s22/tree/main/assignment-3).
 
 ## Class Diagram
-![image](https://user-images.githubusercontent.com/97997053/179635617-543a0da0-989e-4513-b946-df80c3ec9acf.png)
+![image](https://user-images.githubusercontent.com/97997053/180091749-e1c2b85d-eddf-444b-ac7f-e0749d697db7.png)
 
 ## Application Design
 ### Server
