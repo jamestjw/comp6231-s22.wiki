@@ -40,10 +40,10 @@ When all file parts have been successfully uploaded to Slave nodes. The Master n
 
 The interface that we expose to clients for the purposes of uploading files is
 ```java
-public void upload(String filename, int filesize, byte[] data) throws RemoteException, IOException, BrokenFileException, InsufficientStorageException, DuplicateFilenameException, NoSuchAlgorithmException;
+public void upload(String filename, int filesize, IRemoteInputStream input) throws RemoteException, IOException, BrokenFileException, InsufficientStorageException, DuplicateFilenameException, NoSuchAlgorithmException;
 ```
 
-The client is expected to read the file into a byte array and invoke this method via RMI.
+The client is expected to create a class that extends `UnicastRemoteObject` and implements the `IRemoteInputStream` interface to pass the file to the server.
 
 <u>List uploaded files</u>
 
@@ -75,10 +75,10 @@ For the purposes of downloading files, the Master node uses the `READ_TAG` (as i
 The RMI interface exposed is as follows:
 
 ```java
-public byte[] download(String url) throws RemoteException, IOException, FileDoesNotExistException, InvalidURLException;
+public void download(String url, IRemoteOutputStream output) throws RemoteException, IOException, FileDoesNotExistException, InvalidURLException;
 ```
 
-Once again, the client is expected to provide a URL to the file and will obtain a byte array containing the contents of the file.
+Once again, the client is expected to provide a URL to the file and an instance of class that extends `UnicastRemoteObject` and implements the `IRemoteOutputStream` interface to receive the output file from the Server.
 
 #### Slave class
 Each instance of a Slave class contains a single byte array to store the data. Given a particular cluster number, the Slave node will calculate the appropriate offset into this byte array. Upon the start up of the Slave node, it begins listening to requests sent to it via MPI from the Master node. When it receives a message, it inspects the lower 3 bits of the tag in order to find out if it is a **read** or **write** request.
